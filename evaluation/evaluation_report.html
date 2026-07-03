@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>YOLOv8 HSI Evaluation Report</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 24px; color: #1f2937; }
+    h1, h2 { margin-bottom: 8px; }
+    img { max-width: 100%; border: 1px solid #d1d5db; }
+    table { border-collapse: collapse; width: 100%; margin-top: 12px; }
+    th, td { border: 1px solid #d1d5db; padding: 6px 8px; font-size: 13px; }
+    th { background: #f3f4f6; }
+    section { margin: 26px 0; }
+  </style>
+</head>
+<body>
+  <h1>YOLOv8 HSI Scratch Detection Evaluation</h1>
+  <h2>Summary</h2>
+  <ul><li><strong>iou_threshold</strong>: 0.5000</li>
+<li><strong>confidence_threshold</strong>: 0.0000</li>
+<li><strong>num_images</strong>: 1.0000</li>
+<li><strong>num_ground_truth</strong>: 8.0000</li>
+<li><strong>num_predictions</strong>: 8.0000</li>
+<li><strong>tp</strong>: 8.0000</li>
+<li><strong>fp</strong>: 0.0000</li>
+<li><strong>fn</strong>: 0.0000</li>
+<li><strong>precision</strong>: 1.0000</li>
+<li><strong>recall</strong>: 1.0000</li>
+<li><strong>f1</strong>: 1.0000</li>
+<li><strong>accuracy</strong>: 1.0000</li>
+<li><strong>mean_iou_tp</strong>: 0.7621</li>
+<li><strong>mAP50</strong>: 1.0000</li>
+<li><strong>mAP50_95</strong>: 0.5437</li></ul>
+  <section><h2>Metric Bars</h2><img src="metric_bars.png" /></section>
+<section><h2>Confidence Threshold Curves</h2><img src="confidence_threshold_curves.png" /></section>
+<section><h2>IoU Histogram</h2><img src="iou_histogram.png" /></section>
+<section><h2>Confidence Histogram</h2><img src="confidence_histogram.png" /></section>
+<section><h2>sample_0 GT and Prediction Overlay</h2><img src="sample_0_overlay_gt_pred.png" /></section>
+<section><h2>sample_0 Object Gallery</h2><img src="sample_0_object_gallery.png" /></section>
+  <h2>Match Details</h2>
+  <table>
+    <thead><tr><th>Image</th><th>Status</th><th>GT Label</th><th>Confidence</th><th>IoU</th></tr></thead>
+    <tbody><tr><td>sample_0</td><td>TP</td><td>3</td><td>0.942887</td><td>0.819698</td></tr><tr><td>sample_0</td><td>TP</td><td>2</td><td>0.857123</td><td>0.820941</td></tr><tr><td>sample_0</td><td>TP</td><td>1</td><td>0.830625</td><td>0.728551</td></tr><tr><td>sample_0</td><td>TP</td><td>4</td><td>0.829503</td><td>0.773680</td></tr><tr><td>sample_0</td><td>TP</td><td>6</td><td>0.598152</td><td>0.739395</td></tr><tr><td>sample_0</td><td>TP</td><td>7</td><td>0.521536</td><td>0.663610</td></tr><tr><td>sample_0</td><td>TP</td><td>5</td><td>0.376940</td><td>0.677488</td></tr><tr><td>sample_0</td><td>TP</td><td>8</td><td>0.326663</td><td>0.873664</td></tr></tbody>
+  </table>
+</body>
+</html>

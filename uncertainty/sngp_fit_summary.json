@@ -1,0 +1,13 @@
+{
+  "num_samples": 357,
+  "num_positive": 141,
+  "num_negative": 216,
+  "num_features": 384,
+  "ridge": 2.0,
+  "length_scale": 2.0,
+  "bands": [
+    104,
+    137,
+    91
+  ]
+}

@@ -1,0 +1,22 @@
+# Python caches
+__pycache__/
+*.py[cod]
+
+# IDE and local Ultralytics settings
+.idea/
+.vscode/
+.ultralytics/
+
+# Generated datasets and training artifacts
+dataset/
+runs/
+
+# Model weights and archives
+*.pt
+*.pth
+*.onnx
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db

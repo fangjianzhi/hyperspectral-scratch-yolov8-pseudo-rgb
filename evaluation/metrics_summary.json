@@ -1,0 +1,17 @@
+{
+  "iou_threshold": 0.5,
+  "confidence_threshold": 0.0,
+  "num_images": 1,
+  "num_ground_truth": 8,
+  "num_predictions": 8,
+  "tp": 8,
+  "fp": 0,
+  "fn": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "accuracy": 1.0,
+  "mean_iou_tp": 0.7621283160152927,
+  "mAP50": 1.0,
+  "mAP50_95": 0.54375
+}

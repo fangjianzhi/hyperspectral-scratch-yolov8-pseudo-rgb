@@ -1,0 +1,7 @@
+[
+  {
+    "csv": "D:\\高光谱\\室内划痕实验\\npy_images\\hsi_yolov8\\uncertainty\\sample_0_detections_sngp.csv",
+    "vis": "D:\\高光谱\\室内划痕实验\\npy_images\\hsi_yolov8\\uncertainty\\sample_0_sngp_uncertainty.png",
+    "num_detections": 8
+  }
+]
