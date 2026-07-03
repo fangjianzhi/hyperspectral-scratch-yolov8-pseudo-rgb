@@ -1,7 +1,12 @@
-# HSI YOLOv8 Scratch Detection
+# Hyperspectral Scratch Detection with YOLOv8 (Pseudo-RGB Input)
 
-This project converts the hyperspectral scratch dataset in this folder into a
-YOLOv8 detection dataset, then trains and predicts with Ultralytics YOLOv8.
+This repository is the **pseudo-RGB input version** of the hyperspectral scratch
+detection project. It selects three informative bands from each hyperspectral
+cube, maps them to a three-channel image, and then trains and predicts with
+Ultralytics YOLOv8.
+
+It should not be confused with the companion **direct-HSI input version**, in
+which all 462 spectral bands are fed directly into a modified YOLOv8 network.
 
 The pipeline is intentionally different from the older reference project:
 
